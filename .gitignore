@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Raw & built data artifacts (reproduced via scripts/01_fetch_data.py & 02_build_duckdb.py)
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/manifest.json
+data/processed/*
+!data/processed/.gitkeep
+
+# Local editor/OS files
+.DS_Store
+*.swp
+.env

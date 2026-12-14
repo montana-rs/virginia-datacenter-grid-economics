@@ -1,0 +1,14 @@
+delivery_year,start_year,rto_price_usd_mw_day,dom_lda_price_usd_mw_day,dom_in_frr,dom_constrained_lda,ferc_collar_binding,notes,source_reference
+2015/2016,2015,136.00,136.00,false,false,false,Dominion participated in RPM and cleared unconstrained at RTO price,PJM 2015/2016 RPM Base Residual Auction Results
+2016/2017,2016,59.37,59.37,false,false,false,Dominion participated in RPM and cleared unconstrained at RTO price,PJM 2016/2017 RPM Base Residual Auction Results
+2017/2018,2017,120.00,120.00,false,false,false,Dominion participated in RPM and cleared unconstrained at RTO price,PJM 2017/2018 RPM Base Residual Auction Results
+2018/2019,2018,164.77,164.77,false,false,false,Dominion participated in RPM and cleared unconstrained at RTO price,PJM 2018/2019 RPM Base Residual Auction Results
+2019/2020,2019,100.00,100.00,false,false,false,Dominion participated in RPM and cleared unconstrained at RTO price,PJM 2019/2020 RPM Base Residual Auction Results
+2020/2021,2020,76.53,76.53,false,false,false,Dominion participated in RPM and cleared unconstrained at RTO price,PJM 2020/2021 RPM Base Residual Auction Results
+2021/2022,2021,140.00,140.00,false,false,false,Dominion participated in RPM and cleared unconstrained at RTO price,PJM 2021/2022 RPM Base Residual Auction Results
+2022/2023,2022,50.00,,true,false,false,Dominion elected Fixed Resource Requirement (FRR) opt-out from RPM auction,PJM 2022/2023 BRA Results & Monitoring Analytics FRR Summary
+2023/2024,2023,34.13,,true,false,false,Dominion remained under Fixed Resource Requirement (FRR) opt-out,PJM 2023/2024 BRA Results & Monitoring Analytics FRR Summary
+2024/2025,2024,28.92,,true,false,false,Final delivery year of Dominion FRR election cycle,PJM 2024/2025 BRA Results & Monitoring Analytics FRR Summary
+2025/2026,2025,269.92,444.26,false,true,false,Dominion exited FRR and returned to RPM; DOM cleared short as constrained LDA for first time,PJM 2025/2026 RPM Base Residual Auction Report (Aug 2024)
+2026/2027,2026,329.17,329.17,false,false,true,Entire RTO including DOM hit FERC-approved capacity price cap collar,PJM 2026/2027 RPM Base Residual Auction Report (Jul 2025)
+2027/2028,2027,333.44,333.44,false,false,true,Entire RTO including DOM hit adjusted FERC-approved capacity price cap collar,PJM 2027/2028 RPM Base Residual Auction Report (Dec 2025)

@@ -1,0 +1,8 @@
+subset,label_type,post_2019_coef,post_2019_se,post_2019_p,pre_pjm2526_coef,pre_pjm2526_p,post_pjm2526_coef,post_pjm2526_p
+"Base 4 Peers (MD, PA, NC, WV)",pre_registered,0.001,0.242,0.9966,0.085,0.7401,-0.36,0.0852
+"Drop MD (PA, NC, WV)",pre_registered,-0.067,0.168,0.6903,-0.093,0.6067,0.048,0.7745
+"Drop PA (MD, NC, WV)",pre_registered,0.063,0.234,0.7875,0.098,0.6929,-0.089,0.6899
+"Drop NC (PJM-Only Peers: MD, PA, WV)",pre_registered,-0.173,0.319,0.5865,-0.016,0.9603,-0.853,0.0007
+"Drop WV (MD, PA, NC)",pre_registered,0.181,0.293,0.5354,0.35,0.2294,-0.548,0.0153
+"Add OH (MD, PA, NC, WV, OH)",pre_registered,0.03,0.237,0.899,0.127,0.6072,-0.389,0.0527
+Non-PJM Neighbor Only (NC / SERC),exploratory,0.524,0.188,0.0054,0.387,0.0324,1.116,0.0

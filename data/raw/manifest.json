@@ -1,0 +1,118 @@
+{
+  "generated_utc": "2026-12-14T18:52:52.753460+00:00",
+  "files": [
+    {
+      "filename": "eia861m_sales_revenue.xlsx",
+      "url": "https://www.eia.gov/electricity/data/eia861m/xls/sales_revenue.xlsx",
+      "bytes": 2290692,
+      "sha256": "ac60d38ab6d0ab28093b123e11a696f3f62ecb8d68d3adcba000f797ef6a3ed6",
+      "downloaded_utc": "cached_local",
+      "http_status": 200
+    },
+    {
+      "filename": "fred_cpiaucsl.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2014-01-01",
+      "bytes": 2964,
+      "sha256": "a6aca257155ff9f1dd1e506b8108a975cece979f136fd6e35d02b4c03e339bd0",
+      "downloaded_utc": "cached_local",
+      "http_status": 200
+    },
+    {
+      "filename": "fred_mhhngsp.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MHHNGSP&cosd=2014-01-01",
+      "bytes": 2505,
+      "sha256": "d1782416aa5c424399d8e54e0412ef391cf2f505afb157045ecc2154be8df581",
+      "downloaded_utc": "cached_local",
+      "http_status": 200
+    },
+    {
+      "filename": "f8612015.zip",
+      "url": "https://www.eia.gov/electricity/data/eia861/archive/zip/f8612015.zip",
+      "bytes": 4391160,
+      "sha256": "a8ab1ac504f9d62ed83acf7bcce8000aefb360c0a9d1b66e8c97761557e49ef1",
+      "downloaded_utc": "2026-12-14T18:52:49.171249+00:00",
+      "http_status": 200
+    },
+    {
+      "filename": "f8612016.zip",
+      "url": "https://www.eia.gov/electricity/data/eia861/archive/zip/f8612016.zip",
+      "bytes": 4930673,
+      "sha256": "8cbcd008780c2861ca10e4dfc3e44fddc4d3db3cb4cbd34f40eccbd673485515",
+      "downloaded_utc": "2026-12-14T18:52:49.439441+00:00",
+      "http_status": 200
+    },
+    {
+      "filename": "f8612017.zip",
+      "url": "https://www.eia.gov/electricity/data/eia861/archive/zip/f8612017.zip",
+      "bytes": 5981558,
+      "sha256": "474d391ce1814af24334aec2c94a6421295f00d262fb8cfc153a5dea197dcc14",
+      "downloaded_utc": "2026-12-14T18:52:49.756265+00:00",
+      "http_status": 200
+    },
+    {
+      "filename": "f8612018.zip",
+      "url": "https://www.eia.gov/electricity/data/eia861/archive/zip/f8612018.zip",
+      "bytes": 6030180,
+      "sha256": "90f1d9e34665d91347d476ade7ff88261896a158eda640b7ec7002b8027eb8f8",
+      "downloaded_utc": "2026-12-14T18:52:50.059960+00:00",
+      "http_status": 200
+    },
+    {
+      "filename": "f8612019.zip",
+      "url": "https://www.eia.gov/electricity/data/eia861/archive/zip/f8612019.zip",
+      "bytes": 5348318,
+      "sha256": "25043e6baa8f6bf28892b22b06877b9efef2a22b19dd32e0f3b0c9b720e222e9",
+      "downloaded_utc": "2026-12-14T18:52:50.940816+00:00",
+      "http_status": 200
+    },
+    {
+      "filename": "f8612020.zip",
+      "url": "https://www.eia.gov/electricity/data/eia861/archive/zip/f8612020.zip",
+      "bytes": 4453359,
+      "sha256": "abed9f678bd7f7d97dced210205eb9c894d0536ee5ec0041a45e3c329d41e616",
+      "downloaded_utc": "2026-12-14T18:52:51.463640+00:00",
+      "http_status": 200
+    },
+    {
+      "filename": "f8612021.zip",
+      "url": "https://www.eia.gov/electricity/data/eia861/archive/zip/f8612021.zip",
+      "bytes": 4427163,
+      "sha256": "6008618e91bc0e70d841ebbc19283b96b66d7ac95e20b3ad553bd31a20cd7bd4",
+      "downloaded_utc": "2026-12-14T18:52:51.774219+00:00",
+      "http_status": 200
+    },
+    {
+      "filename": "f8612022.zip",
+      "url": "https://www.eia.gov/electricity/data/eia861/archive/zip/f8612022.zip",
+      "bytes": 4387531,
+      "sha256": "fe2530295d931c3bc2340918a389745c378e0e6dc960db7c6269b52a616247e0",
+      "downloaded_utc": "2026-12-14T18:52:52.325714+00:00",
+      "http_status": 200
+    },
+    {
+      "filename": "f8612023.zip",
+      "url": "https://www.eia.gov/electricity/data/eia861/archive/zip/f8612023.zip",
+      "bytes": 4604583,
+      "sha256": "0acd67ab84cdaef09fd47b4449f2c944f8731c2b3c695ec3a97bb6c0690a4d61",
+      "downloaded_utc": "2026-12-14T18:52:52.747894+00:00",
+      "http_status": 200
+    },
+    {
+      "filename": "f8612024.zip",
+      "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612024.zip",
+      "bytes": 4568208,
+      "sha256": "77ce49c60ac5a6bad50c442fc401aad5404a21da875dc5cbaba353af5ede54de",
+      "downloaded_utc": "cached_local",
+      "http_status": 200
+    },
+    {
+      "filename": "f8612025.zip",
+      "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+      "bytes": 4756816,
+      "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396",
+      "downloaded_utc": "cached_local",
+      "http_status": 200
+    }
+  ],
+  "unavailable_optional": []
+}
